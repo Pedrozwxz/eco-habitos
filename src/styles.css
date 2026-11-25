@@ -1,0 +1,23 @@
+body { font-family: system-ui, sans-serif; margin: 0; background: #f1f8f2; color: #1b3a24; }
+header { background: #2e7d32; color: #fff; padding: 12px 24px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; }
+header h1 { margin: 0; font-size: 1.4rem; }
+nav a { color: #fff; margin-left: 16px; text-decoration: none; padding: 4px 8px; border-radius: 6px; }
+nav a.ativo { background: rgba(255,255,255,.25); }
+main { max-width: 720px; margin: 24px auto; padding: 0 16px; }
+form { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 16px; }
+input, select { padding: 8px; border: 1px solid #9bc9a0; border-radius: 6px; }
+form input { flex: 1; min-width: 200px; }
+button { padding: 8px 14px; border: 0; border-radius: 6px; background: #2e7d32; color: #fff; cursor: pointer; }
+button.perigo { background: #c62828; }
+ul { list-style: none; padding: 0; }
+li { background: #fff; padding: 12px; margin-bottom: 8px; border-radius: 8px; display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
+li small { display: block; color: #5a7a62; }
+li.feito strong { text-decoration: line-through; opacity: .6; }
+.acoes { display: flex; gap: 6px; }
+.cartoes { display: flex; gap: 12px; flex-wrap: wrap; }
+.cartao { background: #fff; padding: 16px; border-radius: 8px; flex: 1; min-width: 160px; display: flex; flex-direction: column; }
+.numero { font-size: 1.8rem; font-weight: bold; color: #2e7d32; }
+.barra { background: #cfe5d2; border-radius: 8px; height: 14px; overflow: hidden; }
+.preenchido { background: #2e7d32; height: 100%; transition: width .3s; }
+.dica { background: #fff8d6; padding: 12px; border-radius: 8px; }
+.vazio { color: #5a7a62; }
