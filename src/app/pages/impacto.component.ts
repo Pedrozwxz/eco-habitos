@@ -46,10 +46,8 @@ const DICAS = [
 })
 export class ImpactoComponent {
   service = inject(HabitoService);
-  // progresso em %, limitado a 100
   progresso = computed(() =>
     Math.min(100, (this.service.totalConcluidos() / (this.service.metaSemanal() || 1)) * 100)
   );
-  // a dica muda a cada dia, usando a data como índice
   dica = DICAS[Math.floor(Date.now() / 86400000) % DICAS.length];
 }

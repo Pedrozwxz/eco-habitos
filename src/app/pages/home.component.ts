@@ -38,7 +38,7 @@ export class HomeComponent {
   novaCategoria = CATEGORIAS[0].nome;
 
   adicionar() {
-    if (!this.novoNome.trim()) return; // não aceita nome vazio
+    if (!this.novoNome.trim()) return;
     this.service.adicionar(this.novoNome.trim(), this.novaCategoria);
     this.novoNome = '';
   }
